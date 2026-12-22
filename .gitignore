@@ -1,0 +1,7 @@
+# Exclude unused large video file
+Evader Gameplay.mp4
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
